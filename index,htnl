@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="e'n">
+    <head>
+        <h1>ASSIGNMENT 2 </h1>
+    </head>
+    <body>
+        <p><b>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Facilis fugit sit aliquid corporis. Dolores nulla, vero nemo cum dolore ipsum. Doloribus eligendi debitis placeat ipsam saepe maxime voluptate unde adipisci.
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed, asperiores exercitationem officiis consequatur et sapiente nemo? Vitae quam distinctio atque eius eligendi porro, inventore dolores quod debitis suscipit molestias quisquam.
+        </b></p>
+        <hr>
+        <ul>
+            <li>my name is umer my cast memon</li>
+            <li>my friend name is haseeb fasse</li>
+            <li>my 2nd friend name ismali</li>
+            <li>my 3rd friend name Dylan</li>
+            <li>my 4th friend name is ali</li>
+            <li>my 5t friend name is ashir</li>
+        </ul>
+        <br> <br>
+        <ol>
+            <li><i>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ullam commodi amet impedit harum nihil a necessitatibus, quam repellat, eligendi facere numquam neque accusantium </i></li>
+             <li><strong>Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt, neque in architecto placeat dolores iusto illo est eaque, velit facilis, repellendus officiis </strong></li>
+             <li><p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Debitis officiis obcaecati eos itaque voluptates, magni quisquam praesentium, mollitia nam impedit fugiat. </p></li>
+             <li><b>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quibusdam labore similique velit, quas omnis explicabo ab, aut pariatur aspernatur temporibus cumque dolor? </b></li>
+        </ol>
+             <hr>
+
+
+             <p><blackqote>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Labore unde esse non dolores dicta nam, sed nisi magnam? Ex sed magnam laborum sit dolore aliquid dignissimos illo rerum id nihil.</blackqote></p>
+             <i>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur, eius? Nihil ipsa aspernatur quos saepe, velit placeat neque numquam aliquam quaerat voluptatum modi. Itaque unde velit perferendis</i>
+
+
+             <br> 
+
+    </body>
+</html>
